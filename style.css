@@ -1,0 +1,54 @@
+body{
+    background-color: lemonchiffon;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title{
+    color: darkgoldenrod;
+    font-size: larger;
+    font-family: fantasy;
+    text-align: center;
+}
+
+.contenedor {
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: lightsalmon;
+width: 50%;
+height: 300px;
+border-radius: 20%;}
+
+
+#preguntas{ 
+    font-family: fantasy;
+    font-size: x-large;
+    text-align: center;
+    color: black;
+
+}
+
+input{
+    width: 30%;
+    height: 20%;
+    background-color: lightgray;
+    border-radius: 10%;
+    border-color: burlywood;
+}
+
+#respuestas{
+    font-family: fantasy;
+    text-align: center;
+    color: darkslategray;
+}
+
+#responder{
+    border-color: darkslategray;
+    border-radius: 30%;
+    margin: 5%;
+    padding: 3%;
+
+}
+
